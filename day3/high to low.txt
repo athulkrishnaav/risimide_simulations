@@ -1,6 +1,5 @@
-Basil 125703
-12:23 PM (10 minutes ago)
-to me, Vikas, steve125721
+
+
 
 #include "halo.h"
 
@@ -49,10 +48,9 @@ R_ON();
 
 delay_us(100);
 
-for (i = 40000; i >= 0; i=i-250) {
+for (i = 0; i < 40000; i=i+250) {
 set_tune(i); delay_us(50);
 }
 
 return 0;
 }
-this is high to low or low to high
